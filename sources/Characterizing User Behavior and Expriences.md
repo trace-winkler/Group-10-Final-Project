@@ -7,3 +7,4 @@ in a digital mental health intervention"
 
 ***Access Here***: [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S1532046419301054)
 
+***Status***: Peer-Reviewed
