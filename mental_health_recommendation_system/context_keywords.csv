@@ -1,0 +1,190 @@
+context_tag,keyword,match_type
+academic_pressure,school,word
+academic_pressure,class,word
+academic_pressure,assignment,word
+academic_pressure,coursework,word
+academic_pressure,studying,word
+academic_pressure,schoolwork,word
+academic_pressure,college,word
+academic_pressure,university,word
+academic_pressure,grades,word
+academic_pressure,professor,word
+academic_pressure,teacher,word
+exams,exam,word
+exams,exams,word
+exams,tests,word
+exams,quiz,word
+exams,quizzes,word
+exams,midterm,word
+exams,finals,word
+exams,final exam,phrase
+exams,test anxiety,phrase
+deadlines,deadline,word
+deadlines,due date,phrase
+deadlines,overdue,word
+deadlines,late submission,phrase
+deadlines,running out of time,phrase
+deadlines,due tomorrow,phrase
+deadlines,due tonight,phrase
+time_management,time management,phrase
+time_management,procrastinating,word
+time_management,procrastination,word
+time_management,can't manage my time,phrase
+time_management,too many things to do,phrase
+time_management,prioritize,word
+time_management,schedule,word
+work_stress,work,word
+work_stress,workload,word
+work_stress,job,word
+work_stress,shift,word
+work_stress,overtime,word
+work_stress,coworker,word
+work_stress,boss,word
+work_stress,manager,word
+work_stress,workplace,word
+workplace_relationships,workplace conflict,phrase
+workplace_relationships,conflict with my boss,phrase
+workplace_relationships,conflict with my manager,phrase
+workplace_relationships,coworker conflict,phrase
+workplace_relationships,work drama,phrase
+workplace_relationships,harassment at work,phrase
+workplace_relationships,bullying at work,phrase
+financial_stress,money,word
+financial_stress,finances,word
+financial_stress,financial,word
+financial_stress,rent,word
+financial_stress,bills,word
+financial_stress,debt,word
+financial_stress,overdue payment,phrase
+financial_stress,can't afford,phrase
+financial_stress,paycheck,word
+financial_stress,expenses,word
+family_conflict,family argument,phrase
+family_conflict,arguing with my parents,phrase
+family_conflict,parents,word
+family_conflict,siblings,word
+family_conflict,family conflict,phrase
+family_conflict,fighting with my family,phrase
+family_conflict,family problems,phrase
+friendship,friend,word
+friendship,friends,word
+friendship,friendship,word
+friendship,best friend,phrase
+friendship,falling out with a friend,phrase
+friendship,friend group,phrase
+friendship,argument with my friend,phrase
+romantic_relationships,relationship,word
+romantic_relationships,partner,word
+romantic_relationships,boyfriend,word
+romantic_relationships,girlfriend,word
+romantic_relationships,spouse,word
+romantic_relationships,dating,word
+romantic_relationships,breakup,word
+romantic_relationships,break up,phrase
+romantic_relationships,ex-partner,word
+social_isolation,lonely,word
+social_isolation,loneliness,word
+social_isolation,isolated,word
+social_isolation,left out,phrase
+social_isolation,no friends,phrase
+social_isolation,feel alone,phrase
+social_isolation,disconnected,word
+social_isolation,social isolation,phrase
+grief_loss,grief,word
+grief_loss,grieving,word
+grief_loss,mourning,word
+grief_loss,passed away,phrase
+grief_loss,loss of a loved one,phrase
+grief_loss,death in the family,phrase
+grief_loss,funeral,word
+grief_loss,bereavement,word
+life_changes,moving,word
+life_changes,relocating,word
+life_changes,graduating,word
+life_changes,starting college,phrase
+life_changes,new job,phrase
+life_changes,major life change,phrase
+life_changes,life transition,phrase
+life_changes,getting married,phrase
+life_changes,retirement,word
+sleep_difficulties,can't sleep,phrase
+sleep_difficulties,cannot sleep,phrase
+sleep_difficulties,trouble sleeping,phrase
+sleep_difficulties,insomnia,word
+sleep_difficulties,waking up at night,phrase
+sleep_difficulties,sleep schedule,phrase
+sleep_difficulties,not getting enough sleep,phrase
+sleep_difficulties,sleep problems,phrase
+self_esteem,low self-esteem,phrase
+self_esteem,self esteem,phrase
+self_esteem,self-worth,word
+self_esteem,not good enough,phrase
+self_esteem,insecure,word
+self_esteem,body image,phrase
+self_esteem,comparing myself,phrase
+self_esteem,lack confidence,phrase
+decision_making,can't decide,phrase
+decision_making,cannot decide,phrase
+decision_making,making a decision,phrase
+decision_making,big decision,phrase
+decision_making,torn between,phrase
+decision_making,weighing my options,phrase
+decision_making,don't know what to choose,phrase
+decision_making,indecisive,word
+caregiving,caregiver,word
+caregiving,caregiving,word
+caregiving,taking care of my parent,phrase
+caregiving,caring for a family member,phrase
+caregiving,elder care,phrase
+caregiving,looking after,phrase
+caregiving,care for my child,phrase
+burnout,burnout,word
+burnout,burned out,phrase
+burnout,burnt out,phrase
+burnout,emotionally exhausted,phrase
+burnout,mentally exhausted,phrase
+burnout,exhausted all the time,phrase
+burnout,overwhelmed,word
+burnout,no energy left,phrase
+seeking_professional_support,looking for a therapist,phrase
+seeking_professional_support,need a therapist,phrase
+seeking_professional_support,find a counselor,phrase
+seeking_professional_support,professional help,phrase
+seeking_professional_support,mental health professional,phrase
+seeking_professional_support,therapy options,phrase
+seeking_professional_support,psychiatrist,word
+seeking_professional_support,psychologist,word
+seeking_professional_support,mental health services,phrase
+seeking_peer_support,peer support,phrase
+seeking_peer_support,support group,phrase
+seeking_peer_support,talk to people who understand,phrase
+seeking_peer_support,people going through the same thing,phrase
+seeking_peer_support,community support,phrase
+crisis_support,i might hurt myself,phrase
+crisis_support,i want to hurt myself,phrase
+crisis_support,i am thinking about suicide,phrase
+crisis_support,i want to end my life,phrase
+crisis_support,i am in immediate danger,phrase
+professional_support,therapist,word
+professional_support,counselor,word
+professional_support,therapy,word
+professional_support,psychologist,word
+professional_support,psychiatrist,word
+professional_support,clinical support,phrase
+professional_support,mental health appointment,phrase
+peer_support,support group,phrase
+peer_support,peer group,phrase
+peer_support,group therapy,phrase
+peer_support,peer community,phrase
+peer_support,talk with others,phrase
+peer_support,shared experiences,phrase
+academic_pressure,exam,word
+academic_pressure,exams,word
+academic_pressure,quiz,word
+grief_loss,lost someone,phrase
+grief_loss,lost a friend,phrase
+grief_loss,lost someone close,phrase
+grief_loss,someone important to me died,phrase
+grief_loss,lost a close friend,phrase
+grief_loss,lost someone important to me,phrase
+grief_loss,someone close to me passed away,phrase
