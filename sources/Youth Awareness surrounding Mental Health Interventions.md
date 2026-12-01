@@ -7,3 +7,5 @@
 YAM was delivered to 1,878 students in 11 schools as part of regular school curricula. A subset of these students (n = 436) completed surveys before and 3 months postdelivery. Surveys included five questions about help seeking behaviors, a measure of intent to seek help (General Help Seeking Questionnaire), two mental health literacy scales, and two mental illness stigma scales (Reported and Intended Behavior Scale and Personal Stigma and Social Distance Scale). Both McNemar's test and repeated measures linear models were used to determine whether the survey outcomes changed after YAM delivery."
 
 ***Access Here***: [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S1054139X20300331?via%3Dihub)
+
+***Status***: Peer-Reviewed
