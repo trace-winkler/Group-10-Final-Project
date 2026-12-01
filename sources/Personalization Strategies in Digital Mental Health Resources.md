@@ -5,3 +5,5 @@
 ***Abstract***: "Although web-based mental health resources have the potential to assist millions, particularly those who face barriers to treatment, most mental health website visitors disengage before accessing resources that can help improve their mental health."
 
 ***Access Here***: [JMIR Publications](https://mental.jmir.org/2025/1/e73188)
+
+***Status***: Peer-Reviewed
